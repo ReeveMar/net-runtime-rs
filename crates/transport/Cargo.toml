@@ -1,0 +1,9 @@
+[package]
+name = "transport"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ringbuf.workspace = true
+runtime.workspace = true

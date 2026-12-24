@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ringbuf",
+    "crates/runtime",
+    "crates/transport",
+    "crates/rpc",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+ringbuf = { path = "crates/ringbuf" }
+runtime = { path = "crates/runtime" }
+transport = { path = "crates/transport" }
+rpc = { path = "crates/rpc" }

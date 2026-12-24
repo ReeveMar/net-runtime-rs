@@ -1,0 +1,10 @@
+[package]
+name = "rpc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ringbuf.workspace = true
+runtime.workspace = true
+transport.workspace = true
